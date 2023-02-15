@@ -1,8 +1,8 @@
 # Introduction
 USB-Cereal is an [open-source project](https://github.com/google/usb-cereal) originated at Google. This USB-Cereal fork by 0xDA is an effort to make USB-Cereal devices available for purchase for developers. A few notes on USB-Cereal compatibility:
 
-*** It requires serial TX/RX lines brought out into SBU1/2 pins.**
-*** USB-Cereal is made compatible with both 1.8V and 3.3V signaling.**
+- **It requires serial TX/RX lines brought out into SBU1/2 pins.**
+- **USB-Cereal is made compatible with both 1.8V and 3.3V signaling.**
 
 # Quick Reference Diagrams
 
